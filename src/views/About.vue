@@ -13,15 +13,15 @@
         <div class="about-section-inner">
           <div class="about-section-header">
             <span class="about-section-number">01</span>
-            <h2 class="about-section-title">我们的使命</h2>
+            <h2 class="about-section-title">建站初衷</h2>
           </div>
           <div class="about-mission-body">
             <div class="about-mission-text">
               <p class="about-lead">
-                何意味 致力于收集、整理和传播中国互联网上的各类热门梗、流行语和网络文化现象。
+                何意味是我的个人知识分享网站。我在这里整理网络热梗和流行语，记录它们的含义、出处和用法。
               </p>
               <p>
-                我们相信，每一个网络热梗都是时代文化的缩影，承载着特定时期人们的情感、态度和集体记忆。通过建立全面、准确、及时的热梗数据库，我们希望帮助用户更好地理解当代网络文化，促进不同年龄层、不同背景人群之间的沟通与理解。
+                看到一句陌生的流行语，你可能会好奇：“这是什么意思？大家为什么这么说？”我建这个网站，就是希望你能查到答案，也能读懂这些词背后的故事。
               </p>
             </div>
             <div class="about-mission-stats">
@@ -34,8 +34,8 @@
                 <span class="stat-label">持续更新</span>
               </div>
               <div class="stat-item">
-                <span class="stat-number">开放</span>
-                <span class="stat-label">社区共建</span>
+                <span class="stat-number">站长</span>
+                <span class="stat-label">个人整理</span>
               </div>
             </div>
           </div>
@@ -75,8 +75,8 @@
                   <path d="M15 14s1 0 1-1-1-4-5-4-5 3-5 4 1 1 1 1h8zm-7.978-1A.261.261 0 0 1 7 12.996c.001-.264.167-1.03.76-1.72C8.312 10.629 9.282 10 11 10c1.717 0 2.687.63 3.24 1.276.593.69.758 1.457.76 1.72l-.008.002a.274.274 0 0 1-.014.002H7.022zM11 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm3-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM6.936 9.28a5.88 5.88 0 0 0-1.23-.247A7.35 7.35 0 0 0 5 9c-4 0-5 3-5 4 0 .667.333 1 1 1h4.216A2.238 2.238 0 0 1 5 13c0-1.01.377-2.042 1.09-2.904.243-.294.533-.634.87-1.01z"/>
                 </svg>
               </div>
-              <h3 class="feature-card-title">社区参与</h3>
-              <p class="feature-card-desc">用户可以提交新发现的热梗，共同建设和完善百科内容，让知识在协作中不断丰富。</p>
+              <h3 class="feature-card-title">词条投稿</h3>
+              <p class="feature-card-desc">欢迎通过词条生成器整理新词条，再到 GitHub 提交。投稿经站长审核通过后才会收录。</p>
             </div>
           </div>
         </div>
@@ -86,9 +86,9 @@
         <div class="about-section-inner">
           <div class="about-section-header">
             <span class="about-section-number">03</span>
-            <h2 class="about-section-title">联系我们</h2>
+            <h2 class="about-section-title">联系站长</h2>
           </div>
-          <p class="about-contact-desc">如果您有任何建议、合作意向或发现了遗漏的热梗，欢迎随时与作者联系。</p>
+          <p class="about-contact-desc">如果你发现词条有误、想补充出处，或对网站有建议，欢迎联系我。</p>
           <div class="contact-grid">
             <a class="contact-card" href="mailto:nico6719@qq.com">
               <div class="contact-card-icon">
@@ -152,9 +152,9 @@ export default {
       title: '关于网站 - 何意味',
       link: [{ rel: 'canonical', href: `${SITE_URL}/about` }],
       meta: [
-        { name: 'description', content: '何意味致力于收集、整理和传播中国互联网上的各类热门梗、流行语和网络文化现象。涵盖收录、实时更新、社区参与等特色功能。' },
+        { name: 'description', content: '了解何意味的建站初衷、词条投稿方式和站长审核流程。' },
         { property: 'og:title', content: '关于网站 - 何意味' },
-        { property: 'og:description', content: '了解何意味的使命与特色，共同建设网络热梗百科。' },
+        { property: 'og:description', content: '了解何意味的建站初衷、词条投稿方式和站长审核流程。' },
         { property: 'og:url', content: `${SITE_URL}/about` }
       ]
     }

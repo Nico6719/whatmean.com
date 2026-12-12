@@ -3,7 +3,7 @@
     <div class="eg-hero">
       <div class="eg-hero-inner">
         <h1 class="eg-hero-title">词条生成器</h1>
-        <p class="eg-hero-subtitle">填写以下信息，生成符合格式的词条JSON文件</p>
+        <p class="eg-hero-subtitle">填写表单生成词条 JSON，再到 GitHub 提交。投稿经站长审核通过后才会收录。</p>
         <div class="eg-hero-divider"></div>
       </div>
     </div>
@@ -135,9 +135,9 @@ export default {
       title: '词条生成器 - 何意味',
       link: [{ rel: 'canonical', href: `${SITE_URL}/entry-generator` }],
       meta: [
-        { name: 'description', content: '使用何意味词条生成器，提交你发现的新网络热梗，共同完善网络热梗百科。' },
+        { name: 'description', content: '使用何意味词条生成器整理网络热梗，通过 GitHub 投稿。投稿经站长审核通过后才会收录。' },
         { property: 'og:title', content: '词条生成器 - 何意味' },
-        { property: 'og:description', content: '提交你发现的新网络热梗，共同完善网络热梗百科。' },
+        { property: 'og:description', content: '分享你发现的网络热梗。投稿经站长审核通过后才会收录。' },
         { property: 'og:url', content: `${SITE_URL}/entry-generator` }
       ]
     }
