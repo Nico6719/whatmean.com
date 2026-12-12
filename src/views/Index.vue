@@ -49,10 +49,10 @@ export default {
   },
   head() {
     return {
-      title: '何意味 - 网络热梗百科，记录时代的网络文化符号',
+      title: '何意味 - 网络热梗百科与知识分享，记录时代的网络文化符号',
       meta: [
         { name: 'description', content: '何意味致力于收集、整理和传播中国互联网上的各类热门梗、流行语和网络文化现象。搜索和浏览海量网络热梗。' },
-        { property: 'og:title', content: '何意味 - 网络热梗百科' },
+        { property: 'og:title', content: '何意味 - 网络热梗百科与知识分享' },
         { property: 'og:description', content: '记录时代的网络文化符号。搜索和浏览海量网络热梗。' },
         { property: 'og:url', content: `${SITE_URL}/` }
       ]
