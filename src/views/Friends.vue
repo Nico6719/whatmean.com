@@ -95,11 +95,6 @@ export default {
           name: '梦涵LOVEの小窝',
           description: '一个一个小涵子的小BLOG，一起来分享生活的小确幸吧~',
           url: 'https://heyuhan.huohuo.ink/'
-        },
-        {
-          name: 'sunxiaochuan2231',
-          description: 'sunxiaochuan2231 的个人站点。',
-          url: 'https://jm91comic.asia'
         }
       ],
       modalVisible: false,
